@@ -1,0 +1,61 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020604"/>
+      <stop offset="0.55" stop-color="#07110D"/>
+      <stop offset="1" stop-color="#020604"/>
+    </linearGradient>
+    <linearGradient id="line" x1="80" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00FF88" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#00FF88"/>
+      <stop offset="1" stop-color="#00FF88" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#00FF88" stroke-opacity="0.055"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="screen">
+      <rect x="28" y="28" width="1144" height="304" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <rect x="28" y="28" width="1144" height="304" rx="16" fill="#030806" fill-opacity="0.78" stroke="#00FF88" stroke-opacity="0.42" stroke-width="2"/>
+
+  <g clip-path="url(#screen)" opacity="0.2" fill="#00FF88" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <text x="56" y="72">01001010 01100001 01110110 01100001 01010011 01100011 01110010 01101001 01110000 01110100</text>
+    <text x="760" y="100">[ SYSTEM ONLINE ]</text>
+    <text x="78" y="300">0x41 0x62 0x68 0x69 0x69 0x38 0x30 0x38 0x34</text>
+    <text x="850" y="324">BUILD // LEARN // REPEAT</text>
+  </g>
+
+  <circle cx="58" cy="54" r="6" fill="#FF5F57"/>
+  <circle cx="78" cy="54" r="6" fill="#FEBC2E"/>
+  <circle cx="98" cy="54" r="6" fill="#28C840"/>
+  <text x="118" y="59" fill="#8AA398" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">secure-shell — abhii@github</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
+    <text x="92" y="133" fill="#91A89E" font-size="20">abhii@github:~$ ./initialize-profile</text>
+    <text x="92" y="200" fill="#00FF88" font-size="58" font-weight="700" letter-spacing="3" filter="url(#glow)">ABHII8084</text>
+    <text x="96" y="242" fill="#D7E9E1" font-size="20" letter-spacing="7">FULL-STACK DEVELOPER // BUILDER</text>
+    <text x="96" y="282" fill="#00FF88" font-size="16">&gt; turning ideas into systems_</text>
+    <rect x="391" y="267" width="10" height="19" fill="#00FF88">
+      <animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <path d="M80 310H1120" stroke="url(#line)" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#00FF88" opacity="0.22">
+    <animate attributeName="y" values="0;357;0" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.22;0" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <path d="M0 22C0 9.85 9.85 0 22 0H1178C1190.15 0 1200 9.85 1200 22V338C1200 350.15 1190.15 360 1178 360H22C9.85 360 0 350.15 0 338V22Z" stroke="#00FF88" stroke-opacity="0.18" stroke-width="3"/>
+</svg>
